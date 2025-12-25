@@ -1,4 +1,5 @@
-import { defineComponent, PropType } from 'vue'
+import { defineComponent } from 'vue'
+import type { PropType } from 'vue'
 import { X } from '../ui/Icons'
 
 interface PopupImage {
